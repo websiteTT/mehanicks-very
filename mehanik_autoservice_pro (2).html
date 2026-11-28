@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111820">
+<meta name="description" content="Автосервис «Механик» в Каменске-Уральском: ремонт и техническое обслуживание автомобилей. Запись по телефону +7 (904) 547-61-53.">
+<meta property="og:title" content="Механик — автосервис в Каменске-Уральском">
+<meta property="og:description" content="Ремонт и техническое обслуживание автомобилей. Свяжитесь с автосервисом по телефону.">
+<meta property="og:type" content="website">
+<title>Механик — автосервис в Каменске-Уральском</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#171c21;--muted:#69727a;--line:#e5e8eb;--paper:#fff;--soft:#f4f6f7;
+ --dark:#111820;--dark2:#1b252e;--accent:#d77b32;--accent-dark:#b95e1d;
+ --max:1200px;--radius:5px;--shadow:0 18px 50px rgba(18,28,38,.10)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 Manrope,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.topline{background:#0c1218;color:#c6cdd2;font-size:12px;letter-spacing:.02em}
+.topline-inner{height:37px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.topline span{display:flex;align-items:center;gap:8px}
+.topline a{color:#fff}
+header{height:82px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{display:flex;align-items:center;gap:13px;min-width:215px}
+.logo-mark{width:43px;height:43px;background:var(--dark);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:800;letter-spacing:-2px;position:relative}
+.logo-mark:after{content:"";position:absolute;width:9px;height:9px;background:var(--accent);right:-3px;bottom:-3px}
+.logo-name{font-size:17px;font-weight:800;line-height:1.1;letter-spacing:.07em}
+.logo-sub{display:block;font-size:9px;color:#7a838a;letter-spacing:.18em;font-weight:700;margin-top:6px}
+nav{display:flex;align-items:center;gap:31px}
+nav a{font-size:12px;font-weight:700;color:#4e5961;transition:color .2s}
+nav a:hover{color:var(--accent-dark)}
+.header-phone{display:flex;align-items:center;gap:12px}
+.header-phone small{display:block;color:#879098;font-size:10px;text-align:right}
+.header-phone strong{font-size:15px;white-space:nowrap}
+.header-phone a:hover{color:var(--accent-dark)}
+.mobile-menu{display:none;border:1px solid var(--line);background:#fff;padding:10px 12px;color:var(--ink)}
+.hero{background:var(--dark);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,18,24,.97) 0%,rgba(12,18,24,.88) 43%,rgba(12,18,24,.25) 100%);pointer-events:none}
+.hero-photo{position:absolute;inset:0 0 0 30%;background-image:url("https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=2000&q=85");background-position:center 55%;background-size:cover;filter:saturate(.55)}
+.hero-content{position:relative;z-index:1;min-height:590px;display:flex;align-items:center;padding-block:82px}
+.hero-copy{max-width:690px}
+.overline{display:flex;align-items:center;gap:12px;color:#e6a36c;text-transform:uppercase;letter-spacing:.19em;font-size:10px;font-weight:800}
+.overline:before{content:"";width:31px;height:2px;background:var(--accent)}
+h1{font-size:clamp(40px,5.5vw,68px);line-height:1.08;letter-spacing:-.055em;margin:24px 0 21px;font-weight:800}
+.hero-copy>p{max-width:560px;color:#c3cbd1;font-size:17px;line-height:1.8;margin:0 0 32px}
+.button-row{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:52px;padding:0 24px;background:var(--accent);color:#fff;font-size:12px;font-weight:800;letter-spacing:.04em;border:1px solid var(--accent);transition:background .2s,border .2s}
+.btn:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+.btn-outline{background:transparent;border-color:rgba(255,255,255,.38);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--dark);border-color:#fff}
+.hero-facts{display:flex;gap:35px;margin-top:53px;padding-top:23px;border-top:1px solid rgba(255,255,255,.2);max-width:560px}
+.hero-fact{font-size:10px;color:#aab4bb;text-transform:uppercase;letter-spacing:.12em}
+.hero-fact strong{display:block;color:#fff;font-size:14px;letter-spacing:0;text-transform:none;margin-bottom:3px}
+.section{padding:96px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:39px}
+.section-label{font-size:10px;text-transform:uppercase;letter-spacing:.18em;font-weight:800;color:var(--accent-dark)}
+h2{font-size:clamp(30px,4vw,43px);line-height:1.18;letter-spacing:-.045em;margin:10px 0 0;font-weight:800}
+.section-intro{max-width:430px;color:var(--muted);font-size:13px;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.service{padding:29px 28px 31px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:210px;transition:background .2s}
+.service:hover{background:var(--soft)}
+.service-number{font-size:10px;font-weight:800;color:var(--accent-dark);letter-spacing:.12em}
+.service h3{font-size:18px;margin:25px 0 9px;letter-spacing:-.02em}
+.service p{font-size:12px;color:var(--muted);margin:0;line-height:1.8}
+.service .arrow{display:block;color:var(--accent-dark);font-size:19px;margin-top:18px}
+.about{background:var(--soft)}
+.about-grid{display:block;max-width:900px;margin-inline:auto}
+
+.about-image:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.65)}
+.about-copy{max-width:860px}.about-copy p{font-size:14px;color:var(--muted);line-height:1.95;max-width:780px}
+.about-points{display:grid;grid-template-columns:repeat(4,1fr);gap:17px 22px;margin-top:34px}
+.about-point{border-top:1px solid #d9dee2;padding-top:12px;font-size:12px;font-weight:700}
+.about-point span{display:block;color:var(--muted);font-weight:400;font-size:11px;margin-top:4px}
+.reviews{background:#fff}
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.review{border:1px solid var(--line);padding:27px 29px;min-height:190px}
+.review-top{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.stars{color:#d68a3c;letter-spacing:2px;font-size:14px}
+
+.review blockquote{margin:19px 0 12px;font-size:13px;line-height:1.85;color:#3f494f}
+.review-source{font-size:10px;color:#929ba2}
+.rating-line{display:flex;align-items:center;gap:12px;margin-top:27px;color:var(--muted);font-size:12px}
+.rating-line strong{font-size:25px;color:var(--ink);letter-spacing:-.04em}
+.contact{background:var(--dark);color:#fff}
+.contact .section-label{color:#e6a36c}
+.contact .section-intro{color:#aeb8bf}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}
+.contact-panel{border:1px solid rgba(255,255,255,.15);padding:31px}
+.contact-panel h3{font-size:18px;margin:0 0 20px}
+.contact-item{display:flex;gap:15px;padding:17px 0;border-top:1px solid rgba(255,255,255,.12)}
+.contact-icon{width:36px;height:36px;display:grid;place-items:center;background:rgba(215,123,50,.16);color:#efa86e;flex:none;font-size:16px}
+.contact-item small{display:block;color:#9da9b1;font-size:10px;margin-bottom:4px}
+.contact-item strong{font-size:13px;line-height:1.6;font-weight:600;overflow-wrap:anywhere}
+.contact-item a{color:#f0ad77}
+.contact-note{font-size:11px;color:#9da9b1;line-height:1.8;margin:17px 0 0}
+.map-panel{min-height:350px;background:#1c2933;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+.map-panel:before,.map-panel:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.08);width:150%;height:100px;transform:rotate(-22deg)}
+.map-panel:after{transform:rotate(31deg);height:130px}
+.map-inner{position:relative;z-index:1}
+.map-pin{width:46px;height:46px;background:var(--accent);display:grid;place-items:center;margin:0 auto 17px;color:#fff;font-size:19px;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.map-pin span{transform:rotate(45deg)}
+.map-inner h3{font-size:18px;margin:0 0 6px}
+.map-inner p{color:#aeb8bf;font-size:12px;margin:0 0 20px}
+.map-inner .btn{min-height:45px}
+.bottom-cta{padding:48px 0;background:#f0f2f3}
+.bottom-cta-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}
+.bottom-cta h2{font-size:clamp(24px,3vw,34px);margin:0}
+.bottom-cta p{margin:6px 0 0;color:var(--muted);font-size:12px}
+footer{background:#0b1116;color:#849099;padding:24px 0;font-size:10px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-inner strong{color:#e2e7ea;letter-spacing:.1em}
+.sticky-call{display:none}
+@media(max-width:900px){
+ nav{gap:16px}.header-phone strong{font-size:13px}.logo{min-width:auto}
+ .hero-content{min-height:540px}.hero-photo{left:10%}
+ .about-grid{gap:38px}
+}
+@media(max-width:700px){
+ .container{width:calc(100% - 34px)}
+ .topline-inner{height:auto;min-height:34px}.topline-inner span:last-child{display:none}
+ header{height:70px}.header-inner{gap:12px}
+ .logo-mark{width:39px;height:39px}.logo-name{font-size:15px}
+ nav{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:18px 22px 22px;border-bottom:1px solid var(--line);box-shadow:0 12px 18px #1112;flex-direction:column;align-items:flex-start;gap:18px}
+ nav.open{display:flex}.mobile-menu{display:block}
+ .header-phone{margin-left:auto}.header-phone small{display:none}.header-phone strong{font-size:12px}
+ .hero:after{background:linear-gradient(90deg,rgba(12,18,24,.96),rgba(12,18,24,.73))}
+ .hero-photo{left:0;opacity:.72;background-position:58% center}
+ .hero-content{min-height:570px;padding-block:65px}
+ h1{font-size:clamp(39px,10vw,55px)}
+ .hero-copy>p{font-size:14px}
+ .hero-facts{gap:18px;margin-top:39px}
+ .hero-fact{font-size:8px}.hero-fact strong{font-size:12px}
+ .section{padding:66px 0}
+ .section-head{display:block;margin-bottom:27px}
+ .section-intro{margin-top:13px}
+ .services{grid-template-columns:1fr}
+ .service{min-height:0;padding:22px}
+ .service h3{margin:15px 0 6px}
+ .service .arrow{margin-top:8px}
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+ 
+ .about-copy{order:1}
+ .about-points{gap:14px}
+ .review-grid{grid-template-columns:1fr}
+ .review{padding:22px}
+ .contact-panel{padding:23px}
+ .map-panel{min-height:280px}
+ .bottom-cta-inner{align-items:flex-start;flex-direction:column}
+ .sticky-call{display:block;position:fixed;z-index:40;bottom:12px;left:12px;right:12px}
+ .sticky-call a{width:100%;box-shadow:0 8px 30px #0005}
+ footer{padding-bottom:85px}
+}
+@media(max-width:390px){.header-phone strong{font-size:11px}.logo-sub{font-size:8px}.button-row .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topline">
+ <div class="container topline-inner">
+  <span>КАМЕНСК-УРАЛЬСКИЙ <b style="color:#d77b32">/</b> СЕВЕРНЫЙ ПРОЕЗД, 4</span>
+  <span>Связаться с автосервисом: <a href="tel:+79045476153">+7 (904) 547-61-53</a></span>
+ </div>
+</div>
+<header>
+ <div class="container header-inner">
+  <a class="logo" href="#home" aria-label="Механик — главная">
+   <span class="logo-mark">М.</span><span><span class="logo-name">МЕХАНИК</span><span class="logo-sub">АВТОСЕРВИС</span></span>
+  </a>
+  <nav id="mainNav" aria-label="Главная навигация">
+   <a href="#services">УСЛУГИ</a><a href="#about">О СЕРВИСЕ</a><a href="#reviews">ОТЗЫВЫ</a><a href="#contacts">КОНТАКТЫ</a>
+  </nav>
+  <div class="header-phone"><div><small>ЗВОНОК ДЛЯ ЗАПИСИ</small><strong><a href="tel:+79045476153">+7 (904) 547-61-53</a></strong></div></div>
+  <button class="mobile-menu" id="menuButton" aria-label="Открыть меню" aria-expanded="false">☰</button>
+ </div>
+</header>
+<main id="home">
+ <section class="hero">
+  <div class="hero-photo" role="img" aria-label="Фотография автомобильной мастерской"></div>
+  <div class="container hero-content">
+   <div class="hero-copy">
+    <div class="overline">Автосервис · Каменск-Уральский</div>
+    <h1>Ремонт и обслуживание автомобилей</h1>
+    <p>Автосервис «Механик» — обслуживание и ремонт легковых автомобилей и коммерческого транспорта. Запишитесь на обслуживание или уточните детали ремонта по телефону.</p>
+    <div class="button-row">
+     <a class="btn" href="tel:+79045476153">ПОЗВОНИТЬ В СЕРВИС&nbsp; ↗</a>
+     <a class="btn btn-outline" href="#contacts">КОНТАКТЫ И АДРЕС</a>
+    </div>
+    <div class="hero-facts">
+     <div class="hero-fact"><strong>4,7 / 5</strong>Оценка клиентов</div>
+     <div class="hero-fact"><strong>19 отзывов</strong>Мнение посетителей</div>
+     <div class="hero-fact"><strong>Каменск-Уральский</strong>Свердловская область</div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="section" id="services">
+  <div class="container">
+   <div class="section-head">
+    <div><div class="section-label">НАПРАВЛЕНИЯ РАБОТЫ</div><h2>Автосервисные услуги</h2></div>
+    <p class="section-intro">Подберём решение с учётом марки автомобиля, характера неисправности и необходимого объёма работ. Детали можно уточнить по телефону.</p>
+   </div>
+   <div class="services">
+    <article class="service"><div class="service-number">01 — ТЕХНИЧЕСКОЕ ОБСЛУЖИВАНИЕ</div><h3>Плановое обслуживание</h3><p>Обслуживание автомобиля с учётом его состояния и запроса владельца. Перечень работ уточняйте у мастера.</p><span class="arrow">↗</span></article>
+    <article class="service"><div class="service-number">02 — РЕМОНТ</div><h3>Ремонт автомобилей</h3><p>Обсудите симптомы и проблему по телефону, чтобы уточнить возможность и порядок ремонта.</p><span class="arrow">↗</span></article>
+    <article class="service"><div class="service-number">03 — КОММЕРЧЕСКИЙ ТРАНСПОРТ</div><h3>Обслуживание транспорта</h3><p>В карточке организации указан ремонт и обслуживание легковых автомобилей и коммерческого транспорта.</p><span class="arrow">↗</span></article>
+   </div>
+  </div>
+ </section>
+ <section class="section about" id="about">
+  <div class="container about-grid">
+   <div class="about-copy">
+    <div class="section-label">АВТОСЕРВИС «МЕХАНИК»</div>
+    <h2>Профессиональный подход к ремонту автомобиля</h2>
+    <p>«Механик» — автосервис в Каменске-Уральском. Сервис занимается техническим обслуживанием и ремонтом легковых автомобилей и коммерческого транспорта.</p>
+    <p>Позвоните заранее, чтобы согласовать время визита и обсудить необходимые работы.</p>
+    <div class="about-points">
+     <div class="about-point">Ремонт и обслуживание<span>Основной профиль сервиса</span></div>
+     <div class="about-point">Удобная связь<span>Прямой звонок по телефону</span></div>
+     <div class="about-point">Адрес в городе<span>Северный проезд, 4</span></div>
+     <div class="about-point">Отзывы клиентов<span>Рейтинг 4,7 · 19 отзывов</span></div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="section reviews" id="reviews">
+  <div class="container">
+   <div class="section-head">
+    <div><div class="section-label">ОТЗЫВЫ КЛИЕНТОВ</div><h2>Что говорят посетители</h2></div>
+    <p class="section-intro">Клиенты отмечают внимательное отношение к автомобилю, качество работы и ответственное отношение мастеров.</p>
+   </div>
+   <div class="review-grid">
+    <article class="review"><div class="review-top"><span class="stars">★★★★★</span></div><blockquote>«Очень хорошо, быстро, качественно ремонтируют машины. Парни относятся ответственно. Лишнего ничего не приписывают и не накручивают».</blockquote><div class="review-source">Олег</div></article>
+    <article class="review"><div class="review-top"><span class="stars">★★★★★</span></div><blockquote>«Чиню там уже пять лет, всё отлично, парни настоящие спецы, мастера своего дела».</blockquote><div class="review-source">Аветик</div></article>
+   </div>
+   <div class="rating-line"><strong>4,7</strong><span>средняя оценка · 19 отзывов</span></div>
+  </div>
+ </section>
+ <section class="section contact" id="contacts">
+  <div class="container">
+   <div class="section-head">
+    <div><div class="section-label">КОНТАКТНАЯ ИНФОРМАЦИЯ</div><h2>Свяжитесь с автосервисом</h2></div>
+    <p class="section-intro">Позвоните, чтобы уточнить график работы, записаться и получить информацию по стоимости работ.</p>
+   </div>
+   <div class="contact-grid">
+    <div class="contact-panel">
+     <h3>Контакты</h3>
+     <div class="contact-item"><span class="contact-icon">☎</span><div><small>ТЕЛЕФОН</small><strong><a href="tel:+79045476153">+7 (904) 547-61-53</a></strong></div></div>
+     <div class="contact-item"><span class="contact-icon">⌖</span><div><small>АДРЕС</small><strong>Северный пр-д, 4<br>Каменск-Уральский, Свердловская обл., 623418</strong></div></div>
+     <div class="contact-item"><span class="contact-icon">◷</span><div><small>РЕЖИМ РАБОТЫ</small><strong>Уточняйте по телефону</strong></div></div>
+     <p class="contact-note">График работы может меняться. Перед визитом рекомендуем позвонить и согласовать время.</p>
+     <div style="margin-top:23px"><a class="btn" href="tel:+79045476153">ПОЗВОНИТЬ СЕЙЧАС&nbsp; ↗</a></div>
+    </div>
+    <div class="map-panel">
+     <div class="map-inner">
+      <div class="map-pin"><span>⌖</span></div>
+      <h3>Автосервис «Механик»</h3>
+      <p>Северный проезд, 4 · Каменск-Уральский</p>
+      <a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?text=%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80-%D0%B4%204%2C%20%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D1%81%D0%BA-%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9">ПОСТРОИТЬ МАРШРУТ&nbsp; ↗</a>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="bottom-cta">
+  <div class="container bottom-cta-inner">
+   <div><h2>Нужна помощь с автомобилем?</h2><p>Позвоните в автосервис «Механик» и расскажите, что требуется сделать.</p></div>
+   <a class="btn" href="tel:+79045476153">+7 (904) 547-61-53&nbsp; ↗</a>
+  </div>
+ </section>
+</main>
+<footer><div class="container footer-inner"><span><strong>МЕХАНИК</strong> · АВТОСЕРВИС</span><span>Каменск-Уральский, Северный проезд, 4</span><span>© <span id="year"></span> · Ремонт и обслуживание автомобилей</span></div></footer>
+<div class="sticky-call"><a class="btn" href="tel:+79045476153">ПОЗВОНИТЬ: +7 (904) 547-61-53</a></div>
+<script>
+const menuButton=document.getElementById('menuButton');
+const mainNav=document.getElementById('mainNav');
+menuButton.addEventListener('click',()=>{
+ const isOpen=mainNav.classList.toggle('open');
+ menuButton.setAttribute('aria-expanded',String(isOpen));
+ menuButton.setAttribute('aria-label',isOpen?'Закрыть меню':'Открыть меню');
+ menuButton.textContent=isOpen?'✕':'☰';
+});
+mainNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+ mainNav.classList.remove('open');
+ menuButton.setAttribute('aria-expanded','false');
+ menuButton.setAttribute('aria-label','Открыть меню');
+ menuButton.textContent='☰';
+}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
